@@ -1,0 +1,11 @@
+name: skoryo_workspace
+publish_to: none
+environment:
+  sdk: ^3.12.2
+workspace:
+  - packages/match_engine
+  - packages/game_core
+  - tools
+  - app
+dev_dependencies:
+  lints: ^6.1.0

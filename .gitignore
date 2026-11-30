@@ -1,0 +1,24 @@
+.dart_tool/
+build/
+coverage/
+.DS_Store
+*.iml
+.idea/
+.flutter-plugins-dependencies
+*.jks
+*.keystore
+key.properties
+
+# Yerel yedekler, tasarım çalışma çıktıları ve dağıtım paketleri
+/_yedek/
+/Claude outputs/
+/generated_images/
+/dist/
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+
+# İç pazar/rakip analizi — yalnızca yerelde
+/GEMINI_INCELEME.md
