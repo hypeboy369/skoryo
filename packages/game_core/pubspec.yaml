@@ -1,0 +1,13 @@
+name: game_core
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.12.2
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.29.0
+dependencies:
+  match_engine:
+    path: ../match_engine
+  archive: ^4.0.9
+  collection: ^1.19.1
