@@ -1,0 +1,24 @@
+name: Skoryo
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.44.4'
+          channel: stable
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - run: dart run tool/check.dart --full
+      - run: flutter build web --release --no-pub
+        working-directory: app
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skoryo-web
+          path: app/build/web/
+          if-no-files-found: error
