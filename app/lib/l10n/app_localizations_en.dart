@@ -174,6 +174,12 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
+  String get topScorers => 'Top scorer';
+
+  @override
+  String get topAssisters => 'Assist leader';
+
+  @override
   String get newCareer => 'New career';
 
   @override

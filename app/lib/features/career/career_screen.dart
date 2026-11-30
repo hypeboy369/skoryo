@@ -326,6 +326,15 @@ class _CareerState extends State<CareerScreen> with WidgetsBindingObserver {
     );
   }
 
+  List<Widget> awardRows(LeagueLeaders? scorers, LeagueLeaders? assisters) => [
+    for (final (label, award) in [
+      (s.topScorers, scorers),
+      (s.topAssisters, assisters),
+    ])
+      if (award != null)
+        Text('$label · ${award.total} · ${award.names.join(', ')}'),
+  ];
+
   List<Widget> seasonSummary(World w) {
     final outcome = w.outcomeOf(w.division), champion = outcome.champion;
     String names(Iterable<ClubId> ids) =>
@@ -335,6 +344,10 @@ class _CareerState extends State<CareerScreen> with WidgetsBindingObserver {
         '${s.finalRank} ${outcome.rankOf(w.manager.club)} · ${s.targetRankLabel} ${w.targetRank}',
       ),
       if (champion != null) Text('${s.champion}: ${names([champion])}'),
+      ...awardRows(
+        w.leagueLeaders(w.division, (p) => p.seasonGoals),
+        w.leagueLeaders(w.division, (p) => p.seasonAssists),
+      ),
       if (outcome.promoted.isNotEmpty)
         Text('${s.promotedClubs}: ${names(outcome.promoted)}'),
       if (outcome.relegated.isNotEmpty)
@@ -620,11 +633,14 @@ class _CareerState extends State<CareerScreen> with WidgetsBindingObserver {
           title: Text(
             '${r.startYear}–${r.startYear + 1} · ${w.competitions.firstWhere((c) => c.id == r.competition).name}',
           ),
-          subtitle: r.promoted
-              ? Text(s.promotedLabel)
-              : r.relegated
-              ? Text(s.relegatedLabel)
-              : null,
+          subtitle: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              if (r.promoted) Text(s.promotedLabel),
+              if (r.relegated) Text(s.relegatedLabel),
+              ...awardRows(r.scorers, r.assisters),
+            ],
+          ),
           trailing: Text('${r.rank}. · ${r.points} ${s.points}'),
         ),
     ]);

@@ -173,6 +173,12 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
+  String get topScorers => 'Gol kralı';
+
+  @override
+  String get topAssisters => 'Asist lideri';
+
+  @override
   String get newCareer => 'Yeni kariyer';
 
   @override

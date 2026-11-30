@@ -14,6 +14,35 @@ World newCareer() {
 bool fit(Player p) => p.injuryDays == 0 && p.suspensionMatches == 0;
 
 void main() {
+  test('league awards include tied leaders only in the selected division', () {
+    var w = newCareer();
+    final league = w.division;
+    expect(w.leagueLeaders(league, (p) => p.seasonGoals), isNull);
+    final rivals = w.clubs
+        .where((c) => league.members.contains(c.id))
+        .take(2)
+        .toList();
+    final outside = w.clubs.firstWhere((c) => !league.members.contains(c.id));
+    for (final c in [...rivals, outside]) {
+      w = w.updateClub(
+        c.copyWith(
+          squad: [
+            c.squad.first.copyWith(seasonGoals: c == outside ? 9 : 4),
+            ...c.squad.skip(1),
+          ],
+        ),
+      );
+    }
+    final winners = w.leagueLeaders(league, (p) => p.seasonGoals)!;
+    expect(winners.total, 4);
+    expect(
+      winners.names,
+      unorderedEquals([
+        for (final c in rivals) '${c.squad.first.name} (${c.shortName})',
+      ]),
+    );
+  });
+
   test(
     'sponsor deadline survives reload and only unresolved offers expire',
     () {
@@ -194,6 +223,15 @@ void main() {
     expect(next.season.fixtures.every((f) => f.result == null), isTrue);
     expect(next.season.standings.every((r) => r.played == 0), isTrue);
     expect(next.history.single.rank, rank);
+    expect(
+      next.history.single.scorers,
+      w.leagueLeaders(w.division, (p) => p.seasonGoals),
+    );
+    expect(next.history.single.assisters!.total, greaterThan(0));
+    final legacy = next.history.single.toJson()
+      ..remove('scorers')
+      ..remove('assisters');
+    expect(SeasonRecord.fromJson(legacy).scorers, isNull);
     Competition league(CompetitionId id) =>
         next.competitions.firstWhere((c) => c.id == id);
     expect(league(top.id).members, hasLength(18));

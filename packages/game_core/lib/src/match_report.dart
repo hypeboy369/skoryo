@@ -95,10 +95,19 @@ MatchReport simulatedReport(
       for (final p in starters)
         p.id: BalanceConfig.scorerWeight(p.position) * p.attributes.shooting,
     };
-    final goals = <PlayerId, int>{};
+    final goals = <PlayerId, int>{}, assists = <PlayerId, int>{};
+    final assistRng = rng.fork('assists:${club.id.value}');
     for (var i = 0; i < scored; i++) {
       final scorer = rng.weightedPick(weights);
       goals[scorer] = (goals[scorer] ?? 0) + 1;
+      if (starters.length > 1 &&
+          assistRng.chance(BalanceConfig.simulatedAssistChance)) {
+        final passer = assistRng.weightedPick({
+          for (final p in starters)
+            if (p.id != scorer) p.id: p.attributes.passing.toDouble(),
+        });
+        assists[passer] = (assists[passer] ?? 0) + 1;
+      }
     }
     for (final p in starters) {
       final sentOff = rng.chance(BalanceConfig.simulatedRedChance);
@@ -115,6 +124,7 @@ MatchReport simulatedReport(
         yellows: booked ? 1 : 0,
         sentOff: sentOff,
         goals: goals[p.id] ?? 0,
+        assists: assists[p.id] ?? 0,
       );
     }
   }

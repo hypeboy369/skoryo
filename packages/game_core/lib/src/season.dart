@@ -313,6 +313,24 @@ Club _newSeasonClub(
 }
 
 extension SeasonCycle on World {
+  LeagueLeaders? leagueLeaders(Competition league, int Function(Player) count) {
+    var highest = 0;
+    final names = <String>[];
+    for (final club in clubs.where((c) => league.members.contains(c.id))) {
+      for (final player in club.squad) {
+        final value = count(player);
+        if (value <= 0 || value < highest) continue;
+        if (value > highest) {
+          highest = value;
+          names.clear();
+        }
+        names.add('${player.name} (${club.shortName})');
+      }
+    }
+    names.sort();
+    return names.isEmpty ? null : LeagueLeaders(highest, names);
+  }
+
   List<Competition> get leagues =>
       competitions.where((c) => c.kind == CompetitionKind.league).toList();
 
@@ -381,6 +399,8 @@ extension SeasonCycle on World {
       startYear: season.startYear,
       club: manager.club,
       competition: own.league.id,
+      scorers: leagueLeaders(own.league, (p) => p.seasonGoals),
+      assisters: leagueLeaders(own.league, (p) => p.seasonAssists),
       rank: own.rankOf(manager.club),
       points: own.table.firstWhere((r) => r.club == manager.club).points,
       target: targetRank,

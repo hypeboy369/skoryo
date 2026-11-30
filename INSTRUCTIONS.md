@@ -560,6 +560,10 @@ En yeni girdi en üstte. Şablon:
 - Sıradaki: <prompt no>
 ```
 
+### 2026-11-30 — Lig gol kralı ve asist lideri
+- Lig özeti ve kariyer geçmişi, sezonun en çok gol atan ve asist yapan oyuncularını kulüp kısaltmalarıyla gösterir. Eşitlikte ödül paylaşılır. Geçmiş kayıtlar sezon devrinden önce alınır.
+- Hızlı simülasyonda gollerin %70'ine ayrı bir tohumlu akışla asist atanır. Golcü dışındaki ilk 11 oyuncuları pas niteliklerine göre seçilir. Eski sezon kayıtlarına geriye dönük ödül atanmaz.
+
 ### 2026-11-30 — GitHub için kaynak paketi ve oynanabilir web derlemesi
 - Dağıtım menüsünden kariyer ve hızlı maça girilir. Oyuncu detayında sezonun gol ve asistleri gösterilir. Sayaçlar kayıtla saklanır ve yeni sezon açılışında sıfırlanır. Eski kayıtlar sayaçları sıfırdan başlatır.
 - README kurulum ve web derleme adımlarını içerir. GitHub Actions push ve pull request için tam kontrol ile web derlemesini çalıştıracak şekilde yapılandırıldı.

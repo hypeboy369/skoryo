@@ -229,6 +229,21 @@ class Season extends DomainValue {
   );
 }
 
+/// Shared league award. Names are captured before summer retirements.
+class LeagueLeaders extends DomainValue {
+  LeagueLeaders(this.total, Iterable<String> names)
+    : names = List.unmodifiable(names);
+  final int total;
+  final List<String> names;
+
+  @override
+  Json toJson() => {'total': total, 'names': names};
+  factory LeagueLeaders.fromJson(Json json) => LeagueLeaders(
+    json['total'] as int,
+    (json['names'] as List).cast<String>(),
+  );
+}
+
 /// One finished season of the managed club, kept for the career history.
 class SeasonRecord extends DomainValue {
   SeasonRecord({
@@ -240,6 +255,8 @@ class SeasonRecord extends DomainValue {
     required this.target,
     this.promoted = false,
     this.relegated = false,
+    this.scorers,
+    this.assisters,
   }) {
     _require(rank >= 1 && target >= 1 && points >= 0, 'season record');
     _require(!(promoted && relegated), 'season movement');
@@ -252,6 +269,7 @@ class SeasonRecord extends DomainValue {
   final int target;
   final bool promoted;
   final bool relegated;
+  final LeagueLeaders? scorers, assisters;
   bool get champion => rank == 1;
   bool get targetMet => rank <= target;
 
@@ -264,6 +282,8 @@ class SeasonRecord extends DomainValue {
     int? target,
     bool? promoted,
     bool? relegated,
+    LeagueLeaders? scorers,
+    LeagueLeaders? assisters,
   }) => SeasonRecord(
     startYear: startYear ?? this.startYear,
     club: club ?? this.club,
@@ -273,6 +293,8 @@ class SeasonRecord extends DomainValue {
     target: target ?? this.target,
     promoted: promoted ?? this.promoted,
     relegated: relegated ?? this.relegated,
+    scorers: scorers ?? this.scorers,
+    assisters: assisters ?? this.assisters,
   );
   @override
   Json toJson() => {
@@ -282,6 +304,8 @@ class SeasonRecord extends DomainValue {
     'rank': rank,
     'points': points,
     'target': target,
+    if (scorers != null) 'scorers': scorers!.toJson(),
+    if (assisters != null) 'assisters': assisters!.toJson(),
     'promoted': promoted,
     'relegated': relegated,
   };
@@ -292,6 +316,12 @@ class SeasonRecord extends DomainValue {
     rank: json['rank'] as int,
     points: json['points'] as int,
     target: json['target'] as int,
+    scorers: json['scorers'] == null
+        ? null
+        : LeagueLeaders.fromJson(json['scorers'] as Json),
+    assisters: json['assisters'] == null
+        ? null
+        : LeagueLeaders.fromJson(json['assisters'] as Json),
     promoted: json['promoted'] as bool? ?? false,
     relegated: json['relegated'] as bool? ?? false,
   );

@@ -410,6 +410,18 @@ abstract class AppLocalizations {
   /// **'Bu sezon: {goals} gol · {assists} asist'**
   String seasonContributions(int goals, int assists);
 
+  /// No description provided for @topScorers.
+  ///
+  /// In tr, this message translates to:
+  /// **'Gol kralı'**
+  String get topScorers;
+
+  /// No description provided for @topAssisters.
+  ///
+  /// In tr, this message translates to:
+  /// **'Asist lideri'**
+  String get topAssisters;
+
   /// No description provided for @newCareer.
   ///
   /// In tr, this message translates to:

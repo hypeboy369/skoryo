@@ -48,6 +48,7 @@ abstract final class BalanceConfig {
   static const staminaFitnessCost = .08,
       simulatedYellowChance = .085,
       simulatedRedChance = .004,
+      simulatedAssistChance = .70,
       matchInjuryBase = .004,
       matchInjuryProneness = .00006,
       matchInjuryFatigue = .00015,

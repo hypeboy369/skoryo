@@ -76,6 +76,8 @@
       }
     }
   },
+  "topScorers": "Top scorer",
+  "topAssisters": "Assist leader",
   "newCareer": "New career",
   "managerName": "Manager name",
   "worldSeed": "World seed",
