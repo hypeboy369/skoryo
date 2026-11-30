@@ -1,0 +1,882 @@
+[
+  {
+    "id": "rival-0",
+    "context": "rival",
+    "question": "Bu rekabette sizi öne çıkaracak ne var?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "rival-1",
+    "context": "rival",
+    "question": "İlk dakikalarda risk alacak mısınız?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "rival-2",
+    "context": "rival",
+    "question": "Tribün baskısına nasıl hazırlanıyorsunuz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "rival-3",
+    "context": "rival",
+    "question": "Bu maçın favorisi kim?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "rival-4",
+    "context": "rival",
+    "question": "Oyuncularınıza rekabeti nasıl anlattınız?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-0",
+    "context": "top",
+    "question": "Liderlik baskısı planınızı etkiliyor mu?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-1",
+    "context": "top",
+    "question": "Zirve yarışında belirleyici ne olacak?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-2",
+    "context": "top",
+    "question": "Rakibin hangi yönünü önemsiyorsunuz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-3",
+    "context": "top",
+    "question": "Bir puan yeterli olur mu?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-4",
+    "context": "top",
+    "question": "Bu takım zirvede kalabilir mi?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-0",
+    "context": "survival",
+    "question": "Alt sıralardan çıkış planınız nedir?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-1",
+    "context": "survival",
+    "question": "Oyuncular puan tablosuna bakıyor mu?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-2",
+    "context": "survival",
+    "question": "Bugün hangi riskleri alabilirsiniz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-3",
+    "context": "survival",
+    "question": "Bu hafta taraftara ne söylersiniz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-4",
+    "context": "survival",
+    "question": "Kritik maçta tecrübeye mi güveneceksiniz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-0",
+    "context": "cup",
+    "question": "Kupada rotasyon düşünüyor musunuz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-1",
+    "context": "cup",
+    "question": "Tek maçlı eleme yaklaşımınızı değiştirir mi?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-2",
+    "context": "cup",
+    "question": "Penaltılara hazır mısınız?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-3",
+    "context": "cup",
+    "question": "Kupa hedefinizi nasıl tanımlarsınız?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-4",
+    "context": "cup",
+    "question": "Bu turu geçmek kulübe ne katar?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-0",
+    "context": "post",
+    "question": "Sonuç oyunu yansıttı mı?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-1",
+    "context": "post",
+    "question": "Maçın kırılma anı neydi?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-2",
+    "context": "post",
+    "question": "Bugün en çok ne öğrendiniz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-3",
+    "context": "post",
+    "question": "Oyuncuların tepkisini nasıl buldunuz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-4",
+    "context": "post",
+    "question": "Bir sonraki maça ne taşıyacaksınız?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-0",
+    "context": "streak",
+    "question": "Seri soyunma odasını nasıl etkiledi?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-1",
+    "context": "streak",
+    "question": "Son haftalarda ne değişti?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-2",
+    "context": "streak",
+    "question": "Bu gidişat kalıcı mı?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-3",
+    "context": "streak",
+    "question": "Seri nedeniyle rutininizi değiştirir misiniz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-4",
+    "context": "streak",
+    "question": "Kaptandan bu hafta ne bekliyorsunuz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-0",
+    "context": "squad",
+    "question": "Forma bekleyen oyunculara mesajınız ne?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-1",
+    "context": "squad",
+    "question": "Transfer söylentileri takımı etkiledi mi?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-2",
+    "context": "squad",
+    "question": "Gençlerin rolü büyüyecek mi?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-3",
+    "context": "squad",
+    "question": "Mutsuz oyuncularla görüştünüz mü?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-4",
+    "context": "squad",
+    "question": "Kadro rekabetini nasıl yönetiyorsunuz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-0",
+    "context": "board",
+    "question": "Yönetimle hedeflerde anlaşıyor musunuz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-1",
+    "context": "board",
+    "question": "Yönetim desteğini hissediyor musunuz?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-2",
+    "context": "board",
+    "question": "Bütçe hedefleri sizi sınırlıyor mu?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-3",
+    "context": "board",
+    "question": "Güveni geri kazanmak için ilk adım nedir?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-4",
+    "context": "board",
+    "question": "Bu hafta yönetimle neleri konuşacaksınız?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "Hazırlığımıza güveniyoruz.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "Sahada üstünlüğümüzü göstereceğiz.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Herkes sorumluluğunu üstlenmeli.",
+        "effect": "pressure"
+      }
+    ]
+  }
+]

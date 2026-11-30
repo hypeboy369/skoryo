@@ -1,0 +1,29 @@
+[
+  {
+    "id": "crest",
+    "name": "Türkiye 1. Lig",
+    "kind": "league",
+    "tier": 1,
+    "promote": 0,
+    "relegate": 3,
+    "country": "TR"
+  },
+  {
+    "id": "vale",
+    "name": "Türkiye 2. Lig",
+    "kind": "league",
+    "tier": 2,
+    "promote": 3,
+    "relegate": 0,
+    "country": "TR"
+  },
+  {
+    "id": "cup",
+    "name": "Türkiye Kupası",
+    "kind": "cup",
+    "tier": 0,
+    "promote": 0,
+    "relegate": 0,
+    "country": "TR"
+  }
+]

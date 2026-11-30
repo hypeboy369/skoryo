@@ -1,0 +1,882 @@
+[
+  {
+    "id": "rival-0",
+    "context": "rival",
+    "question": "What gives you an edge in this rivalry?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "rival-1",
+    "context": "rival",
+    "question": "Will you take risks early on?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "rival-2",
+    "context": "rival",
+    "question": "How are you preparing for the crowd?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "rival-3",
+    "context": "rival",
+    "question": "Who are the favourites?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "rival-4",
+    "context": "rival",
+    "question": "How did you explain the rivalry to your players?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-0",
+    "context": "top",
+    "question": "Does the pressure at the top affect your plans?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-1",
+    "context": "top",
+    "question": "What will decide the title race?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-2",
+    "context": "top",
+    "question": "Which part of their game stands out?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-3",
+    "context": "top",
+    "question": "Would a point be enough?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "top-4",
+    "context": "top",
+    "question": "Can this team stay at the top?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-0",
+    "context": "survival",
+    "question": "How will you get clear of the bottom?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-1",
+    "context": "survival",
+    "question": "Are the players looking at the table?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-2",
+    "context": "survival",
+    "question": "What risks can you afford today?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-3",
+    "context": "survival",
+    "question": "What is your message to supporters this week?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "survival-4",
+    "context": "survival",
+    "question": "Will you rely on experience in this crucial match?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-0",
+    "context": "cup",
+    "question": "Are you considering rotation for the cup?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-1",
+    "context": "cup",
+    "question": "Does knockout football change your approach?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-2",
+    "context": "cup",
+    "question": "Are you ready for penalties?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-3",
+    "context": "cup",
+    "question": "How would you define your cup ambition?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "cup-4",
+    "context": "cup",
+    "question": "What would advancing mean for the club?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-0",
+    "context": "post",
+    "question": "Did the result reflect the game?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-1",
+    "context": "post",
+    "question": "What was the turning point?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-2",
+    "context": "post",
+    "question": "What did you learn today?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-3",
+    "context": "post",
+    "question": "What did you make of the players’ response?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "post-4",
+    "context": "post",
+    "question": "What will you take into the next game?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-0",
+    "context": "streak",
+    "question": "How has the run affected the dressing room?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-1",
+    "context": "streak",
+    "question": "What has changed in recent weeks?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-2",
+    "context": "streak",
+    "question": "Can this run last?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-3",
+    "context": "streak",
+    "question": "Will this run change your routine?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "streak-4",
+    "context": "streak",
+    "question": "What do you expect from your captain this week?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-0",
+    "context": "squad",
+    "question": "What is your message to players waiting for minutes?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-1",
+    "context": "squad",
+    "question": "Have transfer rumours affected the squad?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-2",
+    "context": "squad",
+    "question": "Will younger players get a bigger role?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-3",
+    "context": "squad",
+    "question": "Have you spoken to unhappy players?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "squad-4",
+    "context": "squad",
+    "question": "How do you manage competition for places?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-0",
+    "context": "board",
+    "question": "Do you agree with the board on the objectives?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-1",
+    "context": "board",
+    "question": "Do you feel backed by the board?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-2",
+    "context": "board",
+    "question": "Do budget targets limit your options?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-3",
+    "context": "board",
+    "question": "What is the first step to rebuilding trust?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  },
+  {
+    "id": "board-4",
+    "context": "board",
+    "question": "What will you discuss with the board this week?",
+    "answers": [
+      {
+        "tone": 0,
+        "text": "We trust our preparation.",
+        "effect": "composure"
+      },
+      {
+        "tone": 1,
+        "text": "We intend to show our quality on the pitch.",
+        "effect": "confidence"
+      },
+      {
+        "tone": 2,
+        "text": "Everyone must take responsibility.",
+        "effect": "pressure"
+      }
+    ]
+  }
+]

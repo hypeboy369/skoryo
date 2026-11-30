@@ -1,0 +1,34 @@
+name: skoryo
+description: Offline football management game.
+publish_to: none
+version: 1.0.0+1
+resolution: workspace
+environment:
+  sdk: ^3.12.2
+  flutter: '>=3.44.4'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  game_core:
+    path: ../packages/game_core
+  intl: ^0.20.2
+  path_provider: ^2.1.5
+  web: ^1.1.1
+  match_engine:
+    path: ../packages/match_engine
+  logging: ^1.3.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/data/default_tr/
+    - assets/data/default_tr/overrides/
+    - assets/content/
+    - assets/managers/
