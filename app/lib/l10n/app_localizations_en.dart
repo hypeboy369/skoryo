@@ -207,6 +207,28 @@ class AppLocalizationsEn extends AppLocalizations {
   String get playMatch => 'Play match';
 
   @override
+  String get fullStandings => 'Full standings';
+
+  @override
+  String get playedShort => 'Pld';
+
+  @override
+  String get goalDifferenceShort => 'GD';
+
+  @override
+  String get pointsShort => 'Pts';
+
+  @override
+  String tableRecord(int wins, int draws, int losses) {
+    return '$wins wins · $draws draws · $losses losses';
+  }
+
+  @override
+  String tableGoals(int scored, int conceded) {
+    return 'Goals for: $scored · Goals against: $conceded';
+  }
+
+  @override
   String get standings => 'Standings';
 
   @override

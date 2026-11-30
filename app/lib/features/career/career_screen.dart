@@ -8,6 +8,7 @@ import '../../infrastructure/save_store.dart';
 import '../../l10n/app_localizations.dart';
 import '../../match_view/match_screen.dart';
 import 'career_setup.dart';
+import 'standings_screen.dart';
 
 class CareerScreen extends StatefulWidget {
   const CareerScreen({super.key, this.store, this.quick = false});
@@ -239,6 +240,17 @@ class _CareerState extends State<CareerScreen> with WidgetsBindingObserver {
               Text(
                 '${i + 1}. ${w.clubs.firstWhere((c) => c.id == r.club).name} · ${r.points} ${s.points}',
               ),
+          TextButton(
+            onPressed: busy
+                ? null
+                : () => Navigator.push<void>(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => StandingsScreen(world: w),
+                    ),
+                  ),
+            child: Text(s.fullStandings),
+          ),
         ]),
         section(s.squad, [
           Text(

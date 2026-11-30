@@ -206,6 +206,28 @@ class AppLocalizationsTr extends AppLocalizations {
   String get playMatch => 'Maçı oyna';
 
   @override
+  String get fullStandings => 'Tüm puan durumu';
+
+  @override
+  String get playedShort => 'O';
+
+  @override
+  String get goalDifferenceShort => 'AV';
+
+  @override
+  String get pointsShort => 'P';
+
+  @override
+  String tableRecord(int wins, int draws, int losses) {
+    return '$wins galibiyet · $draws beraberlik · $losses mağlubiyet';
+  }
+
+  @override
+  String tableGoals(int scored, int conceded) {
+    return 'Atılan gol: $scored · Yenilen gol: $conceded';
+  }
+
+  @override
   String get standings => 'Puan durumu';
 
   @override

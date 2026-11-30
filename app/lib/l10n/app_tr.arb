@@ -94,6 +94,35 @@
   "nextMatch": "Sıradaki maç",
   "matchDay": "Maç gününe git",
   "playMatch": "Maçı oyna",
+  "fullStandings": "Tüm puan durumu",
+  "playedShort": "O",
+  "goalDifferenceShort": "AV",
+  "pointsShort": "P",
+  "tableRecord": "{wins} galibiyet · {draws} beraberlik · {losses} mağlubiyet",
+  "tableGoals": "Atılan gol: {scored} · Yenilen gol: {conceded}",
+  "@tableRecord": {
+    "placeholders": {
+      "wins": {
+        "type": "int"
+      },
+      "draws": {
+        "type": "int"
+      },
+      "losses": {
+        "type": "int"
+      }
+    }
+  },
+  "@tableGoals": {
+    "placeholders": {
+      "scored": {
+        "type": "int"
+      },
+      "conceded": {
+        "type": "int"
+      }
+    }
+  },
   "standings": "Puan durumu",
   "points": "Puan",
   "saveGame": "Kaydet",

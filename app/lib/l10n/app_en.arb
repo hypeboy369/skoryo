@@ -87,6 +87,35 @@
   "nextMatch": "Next match",
   "matchDay": "Go to match day",
   "playMatch": "Play match",
+  "fullStandings": "Full standings",
+  "playedShort": "Pld",
+  "goalDifferenceShort": "GD",
+  "pointsShort": "Pts",
+  "tableRecord": "{wins} wins · {draws} draws · {losses} losses",
+  "tableGoals": "Goals for: {scored} · Goals against: {conceded}",
+  "@tableRecord": {
+    "placeholders": {
+      "wins": {
+        "type": "int"
+      },
+      "draws": {
+        "type": "int"
+      },
+      "losses": {
+        "type": "int"
+      }
+    }
+  },
+  "@tableGoals": {
+    "placeholders": {
+      "scored": {
+        "type": "int"
+      },
+      "conceded": {
+        "type": "int"
+      }
+    }
+  },
   "standings": "Standings",
   "points": "Points",
   "saveGame": "Save",

@@ -476,6 +476,42 @@ abstract class AppLocalizations {
   /// **'Maçı oyna'**
   String get playMatch;
 
+  /// No description provided for @fullStandings.
+  ///
+  /// In tr, this message translates to:
+  /// **'Tüm puan durumu'**
+  String get fullStandings;
+
+  /// No description provided for @playedShort.
+  ///
+  /// In tr, this message translates to:
+  /// **'O'**
+  String get playedShort;
+
+  /// No description provided for @goalDifferenceShort.
+  ///
+  /// In tr, this message translates to:
+  /// **'AV'**
+  String get goalDifferenceShort;
+
+  /// No description provided for @pointsShort.
+  ///
+  /// In tr, this message translates to:
+  /// **'P'**
+  String get pointsShort;
+
+  /// No description provided for @tableRecord.
+  ///
+  /// In tr, this message translates to:
+  /// **'{wins} galibiyet · {draws} beraberlik · {losses} mağlubiyet'**
+  String tableRecord(int wins, int draws, int losses);
+
+  /// No description provided for @tableGoals.
+  ///
+  /// In tr, this message translates to:
+  /// **'Atılan gol: {scored} · Yenilen gol: {conceded}'**
+  String tableGoals(int scored, int conceded);
+
   /// No description provided for @standings.
   ///
   /// In tr, this message translates to:
